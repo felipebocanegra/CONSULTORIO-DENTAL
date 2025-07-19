@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🦷 Consultorio Dental Sonrisa Vital - Sistema de Gestión 🗓️
+Este proyecto tiene como objetivo principal optimizar la gestión de la agenda de citas y el manejo de expedientes de pacientes para el Consultorio Dental Sonrisa Vital. La meta es reducir errores manuales, agilizar los procesos administrativos y mejorar la capacidad de seguimiento y comunicación con los pacientes.
 
-## Getting Started
+Características Principales (Fase 2 - Actividad Integradora)
+Gestión de Citas: Interfaz para agendar, modificar y cancelar citas de forma eficiente, reemplazando la agenda manual.
 
-First, run the development server:
+Manejo de Expedientes Digitales: Almacenamiento y acceso rápido a historiales clínicos de pacientes, eliminando las carpetas físicas.
 
-```bash
+Recordatorios Automatizados: Implementación de un sistema para enviar recordatorios de citas, liberando tiempo del personal.
+
+Tecnologías Utilizadas
+Frontend: React 19+ con Next.js
+
+Lenguaje: TypeScript
+
+Estilos: Tailwind CSS, Sass/SCSS, Flexbox/CSS Grid
+
+Control de Versiones: Git, GitHub
+
+Configuración y Ejecución del Proyecto
+Sigue estos pasos para configurar y ejecutar el proyecto en tu entorno local.
+
+Prerrequisitos
+Asegúrate de tener instalado lo siguiente:
+
+Node.js (versión 18 o superior)
+
+npm (Node Package Manager)
+
+Git
+
+Pasos de Instalación
+Clonar el repositorio:
+
+git clone https://github.com/tu-usuario/consultorio-dental-sonrisa-vital.git
+cd consultorio-dental-sonrisa-vital
+
+
+(Nota: Reemplaza https://github.com/tu-usuario/consultorio-dental-sonrisa-vital.git con la URL real de tu repositorio en GitHub.)
+
+Instalar dependencias:
+Abre la terminal en la raíz del proyecto (consultorio-dental-sonrisa-vital/) y ejecuta:
+
+npm install
+
+
+Ejecutar la aplicación en modo desarrollo:
+En la misma terminal, ejecuta:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+La aplicación estará disponible en http://localhost:3000 (o el puerto que Next.js asigne).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Estructura de Carpetas Sugerida
+consultorio-dental-sonrisa-vital/
+├── .git/
+├── node_modules/
+├── public/                # Archivos estáticos (imágenes, favicons)
+├── src/
+│   ├── app/               # Next.js App Router (rutas, layouts, pages)
+│   │   ├── layout.tsx     # Layout principal de la aplicación
+│   │   ├── page.tsx       # Página principal (Home)
+│   │   ├── citas/         # Rutas y componentes para la gestión de citas
+│   │   │   ├── page.tsx
+│   │   │   └── components/
+│   │   ├── pacientes/     # Rutas y componentes para expedientes de pacientes
+│   │   │   ├── page.tsx
+│   │   │   └── [id]/      # Rutas dinámicas para un paciente específico
+│   │   │       └── page.tsx
+│   │   │   └── components/
+│   │   └── api/           # Rutas de API de Next.js (si se usa un backend integrado)
+│   ├── components/        # Componentes reutilizables (Botones, Inputs, etc.)
+│   ├── hooks/             # Custom React Hooks
+│   ├── contexts/          # Context API para estado global
+│   ├── lib/               # Utilidades, funciones de ayuda, configuraciones
+│   ├── styles/            # Archivos Sass/SCSS y configuración de Tailwind
+│   │   ├── globals.css    # Archivo CSS principal (Tailwind base, componentes, utilidades)
+│   │   └── _variables.scss # Variables Sass
+│   │   └── _mixins.scss   # Mixins Sass
+│   │   └── _components.scss # Estilos para componentes custom
+│   ├── types/             # Definiciones de tipos TypeScript (interfaces, types)
+│   └── utils/             # Funciones de utilidad diversas
+├── .env.local             # Variables de entorno (no versionadas)
+├── .gitignore
+├── next.config.mjs        # Configuración de Next.js
+├── package.json
+├── postcss.config.mjs     # Configuración de PostCSS (para Tailwind)
+├── tailwind.config.ts     # Configuración de Tailwind CSS
+├── tsconfig.json          # Configuración de TypeScript
+├── README.md
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

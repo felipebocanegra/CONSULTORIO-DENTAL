@@ -1,0 +1,22 @@
+// src/styles/_components.scss
+.custom-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr; // Por defecto para mobile
+  gap: 1.5rem; // Espacio entre elementos
+
+  @media (min-width: #{$breakpoint-md}) {
+    grid-template-columns: 1fr 2fr; // Ejemplo de CSS Grid en pantallas medianas
+  }
+}
+
+.btn-primary {
+  @include button-styles($primary-color);
+}
